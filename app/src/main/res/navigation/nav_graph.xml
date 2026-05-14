@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.nammaskill.ai.ui.HomeFragment"
+        android:label="@string/home" />
+
+    <fragment
+        android:id="@+id/navigation_chat"
+        android:name="com.nammaskill.ai.ui.ChatFragment"
+        android:label="@string/chatbot" />
+
+    <fragment
+        android:id="@+id/navigation_courses"
+        android:name="com.nammaskill.ai.ui.CoursesFragment"
+        android:label="@string/courses" />
+
+    <fragment
+        android:id="@+id/navigation_resume"
+        android:name="com.nammaskill.ai.ui.ResumeFragment"
+        android:label="@string/resume" />
+
+    <fragment
+        android:id="@+id/navigation_insights"
+        android:name="com.nammaskill.ai.ui.InsightsFragment"
+        android:label="@string/insights" />
+
+    <fragment
+        android:id="@+id/navigation_interview"
+        android:name="com.nammaskill.ai.ui.InterviewFragment"
+        android:label="@string/interview" />
+
+</navigation>

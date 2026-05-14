@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Premium Light Theme Palette -->
+    <color name="primary">#6C63FF</color>
+    <color name="primary_variant">#4A90E2</color>
+    <color name="primary_light">#EEEDFF</color>
+    <color name="background">#F8F9FB</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="border_color">#E5E7EB</color>
+    <color name="accent">#4A90E2</color>
+
+    <!-- Chat Bubbles -->
+    <color name="chat_ai_bg">#FFFFFF</color>
+    <color name="chat_user_bg">#6C63FF</color>
+    <color name="chat_user_text">#FFFFFF</color>
+    <color name="chat_ai_text">#1A1A1A</color>
+
+    <!-- Status Colors -->
+    <color name="success">#10B981</color>
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+
+    <!-- Soft Tones for Icons -->
+    <color name="soft_purple">#F3E8FF</color>
+    <color name="soft_blue">#E0F2FE</color>
+    <color name="soft_pink">#FCE7F3</color>
+    <color name="soft_indigo">#E0E7FF</color>
+    <color name="soft_quote_bg">#F5F3FF</color>
+
+    <color name="cat_blue">#264A90E2</color>
+    <color name="cat_green">#2610B981</color>
+    <color name="cat_pink">#26EF4444</color>
+    <color name="cat_orange">#26F59E0B</color>
+    <color name="cat_indigo">#266C63FF</color>
+
+    <!-- Compatibility Colors -->
+    <color name="surface">#FFFFFF</color>
+    <color name="glass">#40FFFFFF</color>
+    <color name="glass_border">#80FFFFFF</color>
+    <color name="chat_header_start">#6C63FF</color>
+    <color name="chat_header_end">#4A90E2</color>
+    <color name="chat_user_start">#6C63FF</color>
+    <color name="chat_user_end">#4A90E2</color>
+    <color name="chat_background">#F8F9FB</color>
+    <color name="chat_input_bg">#F1F3F6</color>
+    <color name="text_secondary_gray">#6B7280</color>
+    <color name="text_primary_dark">#1A1A1A</color>
+</resources>

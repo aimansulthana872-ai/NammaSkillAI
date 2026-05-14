@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Adaptive Icon Safe Zone is a circle with diameter 72dp (radius 36dp) centered at (54, 54) -->
+
+    <!-- LEFT SIDE: Brain with Circuitry -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34c-11.05,0 -20,8.95 -20,20c0,11.05 8.95,20 20,20V34z M54,70c-8.84,0 -16,-7.16 -16,-16c0,-8.84 7.16,-16 16,-16V70z"/>
+
+    <!-- Circuit Lines on Brain -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,48h4v2h-4z M40,54h6v2h-6z M44,60h4v2h-4z"/>
+
+    <!-- RIGHT SIDE: Bar Graph + Arrow -->
+    <!-- Bars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,64h4v6h-4z M68,54h4v16h-4z M76,44h4v26h-4z"/>
+
+    <!-- Trending Upward Arrow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,58l10,-10l6,6l12,-12v6h2v-10h-10v2h6l-10,10l-6,-6l-10,10z"/>
+
+    <!-- Center Split Line (Clean Vertical Division) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53,30h2v48h-2z"/>
+
+    <!-- Optional subtle inner shadow effect (simulated with semi-transparent white) -->
+    <path
+        android:fillAlpha="0.1"
+        android:fillColor="#000000"
+        android:pathData="M54,34c-11.05,0 -20,8.95 -20,20c0,11.05 8.95,20 20,20V34z" />
+
+</vector>

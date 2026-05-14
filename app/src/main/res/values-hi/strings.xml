@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">नम्मास्किल AI</string>
+    <string name="home">होम</string>
+    <string name="chatbot">चैटबॉट</string>
+    <string name="courses">कोर्सेस</string>
+    <string name="resume">रिज्यूमे</string>
+    <string name="insights">इनसाइट्स</string>
+    <string name="interview">इंटरव्यू</string>
+    <string name="send">भेजें</string>
+    <string name="type_message">संदेश टाइप करें…</string>
+    <string name="welcome">नम्मास्किल AI में आपका स्वागत है</string>
+    <string name="welcome_subtitle">आपका स्मार्ट करियर सहायक</string>
+    <string name="course_recommendation">कोर्स अनुशंसा</string>
+    <string name="resume_generator">रिज्यूमे जनरेटर</string>
+    <string name="career_insights">करियर जानकारी</string>
+    <string name="mock_interview">मॉक इंटरव्यू</string>
+    <string name="generate">बनाएं</string>
+    <string name="enter_name">अपना नाम दर्ज करें</string>
+    <string name="enter_education">अपनी शिक्षा दर्ज करें (जैसे: 10वीं, 12वीं, स्नातक)</string>
+    <string name="enter_skill">अपना कौशल/कोर्स दर्ज करें</string>
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="error">त्रुटि हुई</string>
+    <string name="retry">पुनः प्रयास करें</string>
+    <string name="start_interview">इंटरव्यू शुरू करें</string>
+    <string name="submit_answer">उत्तर जमा करें</string>
+    <string name="type_answer_hint">अपना उत्तर टाइप करें…</string>
+    <string name="interviewer_feedback">साक्षात्कारकर्ता के प्रश्न/प्रतिक्रिया:</string>
+    <string name="enter_role_hint">नौकरी की भूमिका (जैसे: एंड्रॉइड डेवलपर)</string>
+    <string name="please_enter_education">कृपया अपनी शिक्षा दर्ज करें</string>
+    <string name="please_enter_role">कृपया नौकरी की भूमिका दर्ज करें</string>
+    <string name="please_type_answer">कृपया अपना उत्तर टाइप करें</string>
+    <string name="could_not_open_link">लिंक नहीं खोला जा सका</string>
+    <string name="select_language">भाषा चुनें</string>
+    <string name="english">अंग्रेजी</string>
+    <string name="hindi">हिंदी</string>
+    <string name="kannada">कन्नड़</string>
+
+    <!-- About Section -->
+    <string name="about_me">मेरे बारे में</string>
+    <string name="developed_by">सी अयमान सुल्ताना द्वारा विकसित</string>
+    <string name="linkedin_text">लिंक्डइन प्रोफाइल</string>
+    <string name="email_text">ईमेल: aimansulthana872@gmail.com</string>
+    <string name="linkedin_url">https://www.linkedin.com/in/aiman-sulthana-22577a3aa</string>
+    <string name="contact_email">aimansulthana872@gmail.com</string>
+
+    <!-- Chart Titles -->
+    <string name="skill_demand_title">कौशल मांग रुझान</string>
+    <string name="demand_distribution_title">बाजार मांग वितरण</string>
+    <string name="select_language_dialog">अपनी पसंदीदा भाषा चुनें</string>
+    <string name="demand_label">मांग: </string>
+    <string name="salary_label">वेतन: </string>
+    <string name="growth_label">विकास: </string>
+
+    <!-- Additional strings for layouts -->
+    <string name="duration_label">अवधि: </string>
+    <string name="level_label">स्तर: </string>
+    <string name="you">आप</string>
+    <string name="ai_assistant">AI सहायक</string>
+    <string name="please_fill_all_fields">कृपया सभी फ़ील्ड भरें</string>
+</resources>

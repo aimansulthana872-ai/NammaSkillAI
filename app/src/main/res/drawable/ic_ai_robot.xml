@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Rounded Robot Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,2C7.03,2 3,6.03 3,11v5c0,1.66 1.34,3 3,3h12c1.66,0 3,-1.34 3,-3v-5c0,-4.97 -4.03,-9 -9,-9z"/>
+    <!-- Eyes -->
+    <path
+        android:fillColor="#6C63FF"
+        android:pathData="M9,11m-1,0a1,1 0,1 0,2 0a1,1 0,1 0,-2 0"/>
+    <path
+        android:fillColor="#6C63FF"
+        android:pathData="M15,11m-1,0a1,1 0,1 0,2 0a1,1 0,1 0,-2 0"/>
+    <!-- Smile -->
+    <path
+        android:fillColor="#6C63FF"
+        android:pathData="M11,14.5h2c0,0.55 -0.45,1 -1,1s-1,-0.45 -1,-1z"/>
+    <!-- Antenna -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11,0h2v3h-2z"/>
+</vector>

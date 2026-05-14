@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">ನಮ್ಮಸ್ಕಿಲ್ AI</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="chatbot">ಚಾಟ್ ಬೋಟ್</string>
+    <string name="courses">ಕೋರ್ಸ್‌ಗಳು</string>
+    <string name="resume">ರೆಸ್ಯೂಮ್</string>
+    <string name="insights">ಒಳನೋಟಗಳು</string>
+    <string name="interview">ಸಂದರ್ಶನ</string>
+    <string name="send">ಕಳುಹಿಸಿ</string>
+    <string name="type_message">ಸಂದೇಶವನ್ನು ಟೈಪ್ ಮಾಡಿ…</string>
+    <string name="welcome">ನಮ್ಮಸ್ಕಿಲ್ AI ಗೆ ಸ್ವಾಗತ</string>
+    <string name="welcome_subtitle">ನಿಮ್ಮ ಸ್ಮಾರ್ಟ್ ವೃತ್ತಿ ಸಹಾಯಕ</string>
+    <string name="course_recommendation">ಕೋರ್ಸ್ ಶಿಫಾರಸು</string>
+    <string name="resume_generator">ರೆಸ್ಯೂಮ್ ಜನರೇಟರ್</string>
+    <string name="career_insights">ವೃತ್ತಿ ಒಳನೋಟಗಳು</string>
+    <string name="mock_interview">ಅಣಕು ಸಂದರ್ಶನ</string>
+    <string name="generate">ರಚಿಸಿ</string>
+    <string name="enter_name">ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="enter_education">ನಿಮ್ಮ ಶಿಕ್ಷಣವನ್ನು ನಮೂದಿಸಿ (ಉದಾ: 10ನೇ, 12ನೇ, ಪದವಿ)</string>
+    <string name="enter_skill">ನಿಮ್ಮ ಕೌಶಲ್ಯ/ಕೋರ್ಸ್ ನಮೂದಿಸಿ</string>
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="error">ದೋಷ ಸಂಭವಿಸಿದೆ</string>
+    <string name="retry">ಮರುಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="start_interview">ಸಂದರ್ಶನ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="submit_answer">ಉತ್ತರ ಸಲ್ಲಿಸಿ</string>
+    <string name="type_answer_hint">ನಿಮ್ಮ ಉತ್ತರವನ್ನು ಟೈಪ್ ಮಾಡಿ…</string>
+    <string name="interviewer_feedback">ಸಂದರ್ಶಕರ ಪ್ರಶ್ನೆ/ಪ್ರತಿಕ್ರಿಯೆ:</string>
+    <string name="enter_role_hint">ಉದ್ಯೋಗದ ಪಾತ್ರ (ಉದಾ: ಆಂಡ್ರಾಯ್ಡ್ ಡೆವಲಪರ್)</string>
+    <string name="please_enter_education">ದಯವಿಟ್ಟು ನಿಮ್ಮ ಶಿಕ್ಷಣವನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="please_enter_role">ದಯವಿಟ್ಟು ಉದ್ಯೋಗದ ಪಾತ್ರವನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="please_type_answer">ದಯವಿಟ್ಟು ನಿಮ್ಮ ಉತ್ತರವನ್ನು ಟೈಪ್ ಮಾಡಿ</string>
+    <string name="could_not_open_link">ಲಿಂಕ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="select_language">ಭಾಷೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="english">ಇಂಗ್ಲಿಷ್</string>
+    <string name="hindi">ಹಿಂದಿ</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+
+    <!-- About Section -->
+    <string name="about_me">ನನ್ನ ಬಗ್ಗೆ</string>
+    <string name="developed_by">ಅಭಿವೃದ್ಧಿಪಡಿಸಿದವರು ಸಿ ಐಮನ್ ಸುಲ್ತಾನಾ</string>
+    <string name="linkedin_text">ಲಿಂಕ್ಡ್‌ಇನ್ ಪ್ರೊಫೈಲ್</string>
+    <string name="email_text">ಇಮೇಲ್: aimansulthana872@gmail.com</string>
+    <string name="linkedin_url">https://www.linkedin.com/in/aiman-sulthana-22577a3aa</string>
+    <string name="contact_email">aimansulthana872@gmail.com</string>
+
+    <!-- Chart Titles -->
+    <string name="skill_demand_title">ಕೌಶಲ್ಯದ ಬೇಡಿಕೆಯ ಟ್ರೆಂಡ್</string>
+    <string name="demand_distribution_title">ಮಾರುಕಟ್ಟೆ ಬೇಡಿಕೆಯ ಹಂಚಿಕೆ</string>
+    <string name="select_language_dialog">ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಆರಿಸಿ</string>
+    <string name="demand_label">ಬೇಡಿಕೆ: </string>
+    <string name="salary_label">ಸಂಬಳ: </string>
+    <string name="growth_label">ಬೆಳವಣಿಗೆ: </string>
+
+    <!-- Additional strings for layouts -->
+    <string name="duration_label">ಅವಧಿ: </string>
+    <string name="level_label">ಮಟ್ಟ: </string>
+    <string name="you">ನೀವು</string>
+    <string name="ai_assistant">AI ಸಹಾಯಕ</string>
+    <string name="please_fill_all_fields">ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ</string>
+</resources>

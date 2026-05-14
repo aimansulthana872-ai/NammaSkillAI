@@ -1,0 +1,73 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Robot Body/Neck -->
+    <path
+        android:fillColor="#F0F0F0"
+        android:pathData="M10,20h4v1c0,0.55 -0.45,1 -1,1h-2c-0.55,0 -1,-0.45 -1,-1v-1z"/>
+
+    <!-- Rounded Robot Head (Filled) -->
+    <path
+        android:pathData="M12,4c-4.42,0 -8,3.58 -8,8v4c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2v-4c0,-4.42 -3.58,-8 -8,-8z">
+        <gradient
+            android:centerX="12"
+            android:centerY="10"
+            android:gradientRadius="8"
+            android:type="radial">
+            <item android:color="#FFFFFF" android:offset="0" />
+            <item android:color="#F5F5F5" android:offset="1" />
+        </gradient>
+    </path>
+
+    <!-- Glowing Eyes (Left) -->
+    <path
+        android:pathData="M8.5,12m-1.5,0a1.5,1.5 0,1 0,3 0a1.5,1.5 0,1 0,-3 0">
+        <gradient
+            android:centerX="8.5"
+            android:centerY="12"
+            android:gradientRadius="1.5"
+            android:type="radial">
+            <item android:color="#B2A9FF" android:offset="0" />
+            <item android:color="#6C63FF" android:offset="1" />
+        </gradient>
+    </path>
+    <!-- Eye Pupil Glow (Left) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,11.5m-0.5,0a0.5,0.5 0,1 0,1 0a0.5,0.5 0,1 0,-1 0"/>
+
+    <!-- Glowing Eyes (Right) -->
+    <path
+        android:pathData="M15.5,12m-1.5,0a1.5,1.5 0,1 0,3 0a1.5,1.5 0,1 0,-3 0">
+        <gradient
+            android:centerX="15.5"
+            android:centerY="12"
+            android:gradientRadius="1.5"
+            android:type="radial">
+            <item android:color="#B2A9FF" android:offset="0" />
+            <item android:color="#6C63FF" android:offset="1" />
+        </gradient>
+    </path>
+    <!-- Eye Pupil Glow (Right) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15,11.5m-0.5,0a0.5,0.5 0,1 0,1 0a0.5,0.5 0,1 0,-1 0"/>
+
+    <!-- Small Antenna -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11.5,1h1v3h-1z"/>
+    <path
+        android:fillColor="#B2A9FF"
+        android:pathData="M12,1.5m-1,0a1,1 0,1 0,2 0a1,1 0,1 0,-2 0"/>
+
+    <!-- Subtle Smile -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M10,15h4c0,0.55 -0.45,1 -1,1h-2c-0.55,0 -1,-0.45 -1,-1z"/>
+
+</vector>

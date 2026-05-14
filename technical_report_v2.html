@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NammaSkillAI - Comprehensive Technical Documentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 100%);
+            color: white;
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 5px solid #1e3a8a;
+            background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=800&fit=crop&blur=2');
+            background-size: cover;
+            background-position: center;
+            background-blend-mode: overlay;
+            background-color: rgba(248, 249, 250, 0.95);
+        }
+
+        .section h2 {
+            color: #1e3a8a;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #1e3a8a;
+        }
+
+        .section h3 {
+            color: #3730a3;
+            font-size: 1.4em;
+            margin: 20px 0 15px 0;
+        }
+
+        .section h4 {
+            color: #333;
+            font-size: 1.2em;
+            margin: 15px 0 10px 0;
+        }
+
+        .section p, .section ul, .section ol {
+            margin-bottom: 15px;
+        }
+
+        .section ul, .section ol {
+            padding-left: 30px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .tech-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-top: 4px solid #1e3a8a;
+        }
+
+        .tech-card h4 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .tech-card p {
+            color: #555;
+            font-size: 0.95em;
+        }
+
+        .chart-container {
+            margin: 30px 0;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .bar-chart {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .bar-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .bar-label {
+            width: 150px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .bar {
+            flex: 1;
+            height: 30px;
+            background: linear-gradient(90deg, #1e3a8a, #3730a3);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            padding-left: 10px;
+            color: white;
+            font-weight: bold;
+            transition: width 0.5s ease;
+        }
+
+        .feature-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+        }
+
+        .feature-table th, .feature-table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .feature-table th {
+            background: linear-gradient(135deg, #1e3a8a, #3730a3);
+            color: white;
+            font-weight: bold;
+        }
+
+        .feature-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 20px;
+            border-radius: 10px;
+            overflow-x: auto;
+            margin: 20px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #e0e7ff, #c7d2fe);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 100%);
+            color: white;
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+
+        .toc {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 4px solid #1e3a8a;
+        }
+
+        .toc h3 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        .toc ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .toc li {
+            margin-bottom: 8px;
+        }
+
+        .toc a {
+            color: #3730a3;
+            text-decoration: none;
+        }
+
+        .toc a:hover {
+            text-decoration: underline;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                border-radius: 0;
+            }
+            
+            /* Page break rules - prevent content from being split */
+            .section {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            
+            .tech-grid {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            
+            .tech-card {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            
+            .feature-table {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            
+            .code-block {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            
+            .chart-container {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            
+            .bar-chart {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            
+            h3, h4 {
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+            
+            table {
+                page-break-inside: auto;
+            }
+            
+            tr {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            
+            .header {
+                page-break-after: always;
+                break-after: always;
+            }
+            
+            .toc {
+                page-break-after: always;
+                break-after: always;
+            }
+            
+            .footer {
+                page-break-before: always;
+                break-before: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>NammaSkillAI</h1>
+            <p>Comprehensive Technical Documentation & Architecture Report</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Version 1.0 | April 2026</p>
+        </div>
+
+        <div class="toc">
+            <h3>Table of Contents</h3>
+            <ul>
+                <li><a href="#executive-summary">1. Executive Summary</a></li>
+                <li><a href="#system-architecture">2. System Architecture</a></li>
+                <li><a href="#frontend-technologies">3. Frontend Technologies</a></li>
+                <li><a href="#backend-api-integration">4. Backend & API Integration</a></li>
+                <li><a href="#ai-integration">5. AI Integration</a></li>
+                <li><a href="#data-visualization">6. Data Visualization</a></li>
+                <li><a href="#firebase-integration">7. Firebase Integration</a></li>
+                <li><a href="#dependencies-analysis">8. Dependencies Analysis</a></li>
+                <li><a href="#project-structure">9. Project Structure</a></li>
+                <li><a href="#security-best-practices">10. Security & Best Practices</a></li>
+                <li><a href="#implementation-details">11. Implementation Details</a></li>
+                <li><a href="#performance-optimization">12. Performance Optimization</a></li>
+                <li><a href="#future-enhancements">13. Future Enhancements</a></li>
+            </ul>
+        </div>
+
+        <div class="section" id="executive-summary">
+            <h2>1. Executive Summary</h2>
+            <p><strong>NammaSkillAI</strong> is a native Android application designed as an AI-powered career assistance platform that addresses the skill-to-employment gap through intelligent, context-aware interactions. The application provides personalized career guidance, automated resume generation, immersive interview simulations, and data-driven career insights. Built with modern Android development practices following the MVVM architectural pattern, it leverages Large Language Models (LLMs) via the GitHub Models API to deliver sophisticated AI capabilities.</p>
+
+            <h3>Technical Overview</h3>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>Primary Objective</h4>
+                    <p>Bridge the gap between skills and employment through AI-powered guidance and career development tools</p>
+                </div>
+                <div class="tech-card">
+                    <h4>AI Integration</h4>
+                    <p>GPT-4o-mini via GitHub Models API for intelligent natural language processing and response generation</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Platform Specifications</h4>
+                    <p>Native Android application supporting API levels 24-34 (Android 7.0 to Android 14)</p>
+                </div>
+                <div class="tech-card">
+                    <h4>UI Framework</h4>
+                    <p>Material Design 3 with custom glassmorphism effects and modern typography</p>
+                </div>
+            </div>
+
+            <h3>Core Functional Modules</h3>
+            <table class="feature-table">
+                <tr>
+                    <th>Module</th>
+                    <th>Technology</th>
+                    <th>Key Features</th>
+                </tr>
+                <tr>
+                    <td>AI Career Chatbot</td>
+                    <td>GPT-4o-mini</td>
+                    <td>Real-time Q&A, context-aware responses, conversation history</td>
+                </tr>
+                <tr>
+                    <td>Course Recommendation</td>
+                    <td>Rule-based Engine</td>
+                    <td>Education-level filtering, personalized suggestions</td>
+                </tr>
+                <tr>
+                    <td>Resume Generator</td>
+                    <td>GPT-4o-mini</td>
+                    <td>AI-powered content generation, professional formatting</td>
+                </tr>
+                <tr>
+                    <td>Mock Interview</td>
+                    <td>GPT-4o-mini</td>
+                    <td>Role-specific questions, AI feedback, scoring</td>
+                </tr>
+                <tr>
+                    <td>Career Analytics</td>
+                    <td>MPAndroidChart</td>
+                    <td>Interactive charts, market data visualization</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section" id="system-architecture">
+            <h2>2. System Architecture</h2>
+
+            <h3>Architectural Pattern: MVVM (Model-View-ViewModel)</h3>
+            <p>The application implements the <span class="highlight">MVVM architectural pattern</span>, which provides a clear separation of concerns and enhances testability through the following components:</p>
+
+            <h4>Model Layer</h4>
+            <table class="feature-table">
+                <tr>
+                    <th>Component</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Data Classes</td>
+                    <td>ChatRequest, ChatResponse, CareerInsight, Course</td>
+                </tr>
+                <tr>
+                    <td>Repository Pattern</td>
+                    <td>Data abstraction and single source of truth</td>
+                </tr>
+                <tr>
+                    <td>Data Management</td>
+                    <td>Centralized data handling logic</td>
+                </tr>
+            </table>
+
+            <h4>View Layer</h4>
+            <table class="feature-table">
+                <tr>
+                    <th>Component</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Fragments</td>
+                    <td>UI components with ViewBinding for type-safe access</td>
+                </tr>
+                <tr>
+                    <td>LiveData</td>
+                    <td>Reactive data streams with lifecycle awareness</td>
+                </tr>
+                <tr>
+                    <td>Material Design 3</td>
+                    <td>Consistent UI components and theming</td>
+                </tr>
+            </table>
+
+            <h4>ViewModel Layer</h4>
+            <table class="feature-table">
+                <tr>
+                    <th>Component</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Business Logic</td>
+                    <td>Separation from UI components</td>
+                </tr>
+                <tr>
+                    <td>Lifecycle Awareness</td>
+                    <td>Configuration change survival</td>
+                </tr>
+                <tr>
+                    <td>Coroutines</td>
+                    <td>Asynchronous operations management</td>
+                </tr>
+            </table>
+
+            <h3>Architecture Diagram</h3>
+            <div class="code-block">
+Presentation Layer (Fragments + ViewBinding)
+    |
+    v
+Business Logic Layer (ViewModels + LiveData)
+    |
+    v
+Data Layer (Repositories)
+    |
+    v
+Network Layer (Retrofit + OkHttp + Interceptors)
+    |
+    v
+External APIs (GitHub Models API)
+            </div>
+
+            <h3>Key Architectural Components</h3>
+            <table class="feature-table">
+                <tr>
+                    <th>Component</th>
+                    <th>Technology</th>
+                    <th>Implementation Details</th>
+                </tr>
+                <tr>
+                    <td>UI Framework</td>
+                    <td>Material Design 3</td>
+                    <td>Latest Material Design components with custom theming</td>
+                </tr>
+                <tr>
+                    <td>Navigation</td>
+                    <td>Jetpack Navigation</td>
+                    <td>Fragment navigation with bottom navigation component</td>
+                </tr>
+                <tr>
+                    <td>Networking</td>
+                    <td>Retrofit 2.9.0 + OkHttp 4.12.0</td>
+                    <td>Type-safe HTTP client with custom interceptors</td>
+                </tr>
+                <tr>
+                    <td>Async Operations</td>
+                    <td>Kotlin Coroutines</td>
+                    <td>Structured concurrency with viewModelScope</td>
+                </tr>
+                <tr>
+                    <td>Data Observation</td>
+                    <td>LiveData</td>
+                    <td>Reactive data streams with lifecycle awareness</td>
+                </tr>
+                <tr>
+                    <td>Dependency Injection</td>
+                    <td>Manual DI</td>
+                    <td>ViewModelProvider for ViewModel instantiation</td>
+                </tr>
+                <tr>
+                    <td>View Binding</td>
+                    <td>ViewBinding</td>
+                    <td>Type-safe view access replacing findViewById</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section" id="frontend-technologies">
+            <h2>3. Frontend Technologies</h2>
+
+            <h3>Core Technology Stack</h3>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>Programming Language</h4>
+                    <p><strong>Kotlin 1.9.23</strong> - Modern, statically-typed programming language with null safety, extension functions, and coroutines support</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Build System</h4>
+                    <p><strong>Gradle with Kotlin DSL</strong> - Declarative build configuration with type safety and improved IDE support</p>
+                </div>
+                <div class="tech-card">
+                    <h4>UI Framework</h4>
+                    <p><strong>Material Design 3</strong> - Latest Material Design components with dynamic color, updated typography, and enhanced accessibility</p>
+                </div>
+                <div class="tech-card">
+                    <h4>View Access</h4>
+                    <p><strong>ViewBinding</strong> - Compile-time type-safe view access eliminating runtime errors and findViewById overhead</p>
+                </div>
+            </div>
+
+            <h3>UI/UX Implementation Details</h3>
+            <table class="feature-table">
+                <tr>
+                    <th>Feature</th>
+                    <th>Implementation</th>
+                    <th>Benefit</th>
+                </tr>
+                <tr>
+                    <td>Glassmorphism</td>
+                    <td>Semi-transparent cards with blur effects</td>
+                    <td>Modern layered visual hierarchy</td>
+                </tr>
+                <tr>
+                    <td>Custom Typography</td>
+                    <td>Poppins font family (5 weights)</td>
+                    <td>Contemporary aesthetics, improved readability</td>
+                </tr>
+                <tr>
+                    <td>Animation System</td>
+                    <td>Custom AnimationUtils.kt</td>
+                    <td>Smooth transitions, natural motion</td>
+                </tr>
+                <tr>
+                    <td>Fade-in</td>
+                    <td>Fragment entry transitions</td>
+                    <td>Polished user experience</td>
+                </tr>
+                <tr>
+                    <td>Scale Animations</td>
+                    <td>Button interaction feedback</td>
+                    <td>Visual feedback on user actions</td>
+                </tr>
+                <tr>
+                    <td>Pulse Animations</td>
+                    <td>Attention-grabbing elements</td>
+                    <td>Guides user focus</td>
+                </tr>
+            </table>
+
+            <h3>Navigation Architecture</h3>
+            <p>Single Activity Architecture with Jetpack Navigation Component:</p>
+            <div class="code-block">
+Navigation Graph: 5 primary destinations
+- HomeFragment: Welcome screen and feature overview
+- ChatFragment: AI chatbot interface
+- CoursesFragment: Course recommendation system
+- ResumeFragment: Resume generation interface
+- InterviewFragment: Mock interview simulator
+- InsightsFragment: Career analytics dashboard
+
+Bottom Navigation: 5-tab navigation with icon indicators
+            </div>
+
+            <h3>Fragment Implementation Details</h3>
+            <table class="feature-table">
+                <tr>
+                    <th>Fragment</th>
+                    <th>ViewModel</th>
+                    <th>Repository</th>
+                    <th>Key Functionality</th>
+                </tr>
+                <tr>
+                    <td>HomeFragment</td>
+                    <td>N/A</td>
+                    <td>N/A</td>
+                    <td>Static welcome content, feature overview</td>
+                </tr>
+                <tr>
+                    <td>ChatFragment</td>
+                    <td>ChatViewModel</td>
+                    <td>ChatRepository</td>
+                    <td>Real-time chat with message history, streaming UI</td>
+                </tr>
+                <tr>
+                    <td>CoursesFragment</td>
+                    <td>CourseViewModel</td>
+                    <td>CourseRepository</td>
+                    <td>Rule-based course filtering by education level</td>
+                </tr>
+                <tr>
+                    <td>ResumeFragment</td>
+                    <td>ResumeViewModel</td>
+                    <td>ChatRepository</td>
+                    <td>AI-powered resume generation from user input</td>
+                </tr>
+                <tr>
+                    <td>InterviewFragment</td>
+                    <td>InterviewViewModel</td>
+                    <td>ChatRepository</td>
+                    <td>Role-specific interview Q&A with AI feedback</td>
+                </tr>
+                <tr>
+                    <td>InsightsFragment</td>
+                    <td>InsightsViewModel</td>
+                    <td>InsightsRepository</td>
+                    <td>Interactive charts with career market data</td>
+                </tr>
+            </table>
+
+            <h3>Multilingual Support Implementation</h3>
+            <p>Runtime locale switching without application restart using <code>AppCompatDelegate.setApplicationLocales</code>:</p>
+            <ul>
+                <li>Supported languages: English (en), Hindi (hi), Kannada (kn)</li>
+                <li>String resources in <code>values/</code>, <code>values-hi/</code>, <code>values-kn/</code> directories</li>
+                <li>MaterialAlertDialogBuilder for language selection UI</li>
+            </ul>
+        </div>
+
+        <div class="section" id="backend-api-integration">
+            <h2>4. Backend & API Integration</h2>
+
+            <h3>Networking Stack Architecture</h3>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>HTTP Client</h4>
+                    <p><strong>Retrofit 2.9.0</strong> - Type-safe REST client with automatic serialization, support for suspending functions, and converter factory pattern</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Connection Management</h4>
+                    <p><strong>OkHttp 4.12.0</strong> - Efficient HTTP client with connection pooling, request/response interception, and automatic GZIP compression</p>
+                </div>
+                <div class="tech-card">
+                    <h4>JSON Serialization</h4>
+                    <p><strong>Gson 2.10.1</strong> - Google's JSON library for Kotlin object mapping with custom type adapters and field naming strategies</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Timeout Configuration</h4>
+                    <p>30-second timeouts for connection, read, and write operations to accommodate LLM processing latency</p>
+                </div>
+            </div>
+
+            <h3>API Configuration Details</h3>
+            <div class="code-block">
+Base URL: https://models.inference.ai.azure.com/
+Endpoint: POST /chat/completions
+Authentication: Bearer Token (GitHub Models API Key)
+Content-Type: application/json
+Accept: application/json
+
+Request Headers:
+- Authorization: Bearer {GITHUB_MODELS_API_KEY}
+- Content-Type: application/json
+            </div>
+
+            <h3>Interceptor Implementation</h3>
+            <h4>AuthInterceptor</h4>
+            <p>Injects authentication credentials and content-type headers into every request:</p>
+            <div class="code-block">
+private val authInterceptor = Interceptor { chain ->
+    val originalRequest = chain.request()
+    val newRequest = originalRequest.newBuilder()
+        .header("Authorization", "Bearer ${BuildConfig.GITHUB_MODELS_API_KEY}")
+        .header("Content-Type", "application/json")
+        .build()
+    chain.proceed(newRequest)
+}
+            </div>
+
+            <h4>HttpLoggingInterceptor</h4>
+            <p>Logs request/response bodies for debugging purposes (BODY level logging):</p>
+            <div class="code-block">
+private val loggingInterceptor = HttpLoggingInterceptor().apply {
+    level = HttpLoggingInterceptor.Level.BODY
+}
+            </div>
+
+            <h3>API Service Interface</h3>
+            <div class="code-block">
+interface ApiService {
+    @POST("chat/completions")
+    suspend fun chatCompletions(@Body request: ChatRequest): ChatResponse
+}
+            </div>
+
+            <h3>Retrofit Client Configuration</h3>
+            <div class="code-block">
+object RetrofitClient {
+    private const val BASE_URL = "https://models.inference.ai.azure.com/"
+    
+    private val okHttpClient = OkHttpClient.Builder()
+        .addInterceptor(authInterceptor)
+        .addInterceptor(loggingInterceptor)
+        .connectTimeout(30, TimeUnit.SECONDS)
+        .readTimeout(30, TimeUnit.SECONDS)
+        .writeTimeout(30, TimeUnit.SECONDS)
+        .build()
+    
+    private val retrofit: Retrofit by lazy {
+        Retrofit.Builder()
+            .baseUrl(BASE_URL)
+            .client(okHttpClient)
+            .addConverterFactory(GsonConverterFactory.create())
+            .build()
+    }
+    
+    val apiService: ApiService by lazy {
+        retrofit.create(ApiService::class.java)
+    }
+}
+            </div>
+        </div>
+
+        <div class="section" id="ai-integration">
+            <h2>5. AI Integration</h2>
+
+            <h3>GitHub Models API Integration</h3>
+            <p>The application integrates with GitHub Models API to access state-of-the-art language models for natural language processing tasks:</p>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>Primary Model</h4>
+                    <p><strong>GPT-4o-mini</strong> - Optimized variant of GPT-4o designed for fast, efficient responses with reduced latency and cost</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Alternative Models</h4>
+                    <p>phi-3-mini, mistral (configurable via model parameter in ChatRequest)</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Security Implementation</h4>
+                    <p>API key stored in local.properties (gitignored), injected via BuildConfig during build process</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Performance Optimization</h4>
+                    <p>30-second timeout configuration, coroutine-based async operations, proper error handling</p>
+                </div>
+            </div>
+
+            <h3>AI-Powered Feature Implementation</h3>
+
+            <h4>1. AI Career Chatbot</h4>
+            <p><strong>Implementation:</strong></p>
+            <ul>
+                <li>Real-time career guidance and Q&A through conversational interface</li>
+                <li>Context-aware responses using message history in request payload</li>
+                <li>Streaming-like UI with loading indicators and smooth message transitions</li>
+                <li>Error handling with user-friendly error messages via LiveData observation</li>
+                <li>RecyclerView with ChatAdapter for efficient message list management</li>
+            </ul>
+
+            <p><strong>Technical Details:</strong></p>
+            <div class="code-block">
+ChatAdapter Implementation:
+- ViewHolder pattern for efficient RecyclerView scrolling
+- Dynamic bubble styling based on message sender (user/AI)
+- Gravity-based layout positioning (END for user, START for AI)
+- Timestamp generation using SimpleDateFormat
+- Markdown cleaning for AI responses using TextUtils.cleanMarkdown()
+            </div>
+
+            <h4>2. Resume Generator</h4>
+            <p><strong>Implementation:</strong></p>
+            <ul>
+                <li>User input collection: Name, Education, Skills</li>
+                <li>Structured prompt construction for LLM processing</li>
+                <li>Professional resume content generation with proper formatting</li>
+                <li>Copy-friendly output format for easy integration with document editors</li>
+            </ul>
+
+            <p><strong>Prompt Engineering:</strong></p>
+            <div class="code-block">
+Resume Generation Prompt Structure:
+"Generate a professional resume for a student with:
+Name: {name}
+Education: {education}
+Skill: {skill}
+
+Please include:
+- Professional summary
+- Skills section
+- Education details
+- Relevant coursework
+- Format in a clean, professional structure"
+            </div>
+
+            <h4>3. Mock Interview Simulator</h4>
+            <p><strong>Implementation:</strong></p>
+            <ul>
+                <li>Role-specific interview question generation</li>
+                <li>Persona-based prompting: "Act as an interviewer for {skill} job"</li>
+                <li>Interactive Q&A format with conversation state management</li>
+                <li>Immediate feedback on user responses with scoring</li>
+                <li>Multi-turn conversation support for complete interview simulation</li>
+            </ul>
+
+            <p><strong>Prompt Engineering:</strong></p>
+            <div class="code-block">
+Interview Mode Prompt:
+"Act as an expert interviewer for a {skill} position. 
+Ask me one challenging technical question. Just the question, no intro."
+
+Evaluation Prompt:
+"Evaluate this answer for a {currentRole} interview:
+Question: {currentQuestion}
+User Answer: {answer}
+
+Give professional feedback, a score out of 10, and improvement tips. 
+Then ask the next question."
+            </div>
+
+            <h3>Data Models for AI Integration</h3>
+            <div class="code-block">
+// Request Model
+data class ChatRequest(
+    val model: String = "gpt-4o-mini",
+    val messages: List&lt;Message&gt;
+)
+
+// Message Model
+data class Message(
+    val role: String,  // "user" or "assistant"
+    val content: String
+)
+
+// Response Model
+data class ChatResponse(
+    val id: String,
+    val choices: List&lt;Choice&gt;
+)
+
+data class Choice(
+    val message: Message,
+    val index: Int
+)
+            </div>
+
+            <h3>Repository Pattern Implementation</h3>
+            <div class="code-block">
+class ChatRepository {
+    private val apiService = RetrofitClient.apiService
+    
+    suspend fun sendMessage(userMessage: String, model: String = "gpt-4o-mini"): Result&lt;ChatResponse&gt; {
+        return try {
+            val request = ChatRequest(
+                model = model,
+                messages = listOf(Message(role = "user", content = userMessage))
+            )
+            val response = apiService.chatCompletions(request)
+            Result.success(response)
+        } catch (e: Exception) {
+            Result.failure(e)
+        }
+    }
+    
+    suspend fun sendResumePrompt(name: String, education: String, skill: String): Result&lt;ChatResponse&gt; {
+        val prompt = "Generate a professional resume for a student with:\nName: $name\nEducation: $education\nSkill: $skill"
+        return sendMessage(prompt)
+    }
+    
+    suspend fun sendInterviewPrompt(skill: String): Result&lt;ChatResponse&gt; {
+        val prompt = "Act as an interviewer for $skill job. Ask questions and give feedback."
+        return sendMessage(prompt)
+    }
+}
+            </div>
+        </div>
+
+        <div class="section" id="data-visualization">
+            <h2>6. Data Visualization</h2>
+
+            <h3>MPAndroidChart Integration</h3>
+            <p>The application utilizes <span class="highlight">MPAndroidChart v3.1.0</span> for creating interactive, animated charts with the following specifications:</p>
+
+            <h4>Bar Chart Implementation</h4>
+            <p><strong>Market Demand Analysis:</strong></p>
+            <ul>
+                <li>Vertical bar chart displaying demand percentages across skill categories</li>
+                <li>Custom color palette with premium vibrant colors</li>
+                <li>IndexAxisValueFormatter for dynamic X-axis labeling</li>
+                <li>1200ms Y-axis animation with smooth easing</li>
+                <li>Touch-enabled with pinch-to-zoom and horizontal scrolling</li>
+                <li>Custom grid styling with reduced opacity for cleaner appearance</li>
+            </ul>
+
+            <p><strong>Configuration Details:</strong></p>
+            <div class="code-block">
+BarChart Configuration:
+- setFitBars(true): Bars fit exactly to their values
+- animateY(1200): 1200ms entry animation
+- extraBottomOffset(70f): Space for rotated labels
+- labelRotationAngle(-35f): 35-degree label rotation
+- setVisibleXRangeMaximum(4f): Maximum 4 bars visible
+- axisMaximum(100f): Y-axis capped at 100%
+- gridColor(#F3F4F6): Subtle grid lines
+            </div>
+
+            <h4>Pie Chart Implementation</h4>
+            <p><strong>Market Share Distribution:</strong></p>
+            <ul>
+                <li>Donut-style pie chart with 75f hole radius</li>
+                <li>PercentFormatter for automatic percentage calculation</li>
+                <li>ValuePosition.OUTSIDE_SLICE for cleaner label placement</li>
+                <li>Custom value line styling (length, width, offset)</li>
+                <li>SpannableString for rich-text center label</li>
+                <li>1400ms animation with EaseInOutQuad easing function</li>
+            </ul>
+
+            <p><strong>Configuration Details:</strong></p>
+            <div class="code-block">
+PieChart Configuration:
+- holeRadius(75f): Donut chart style
+- transparentCircleRadius(80f): Outer ring effect
+- setHoleColor(Color.TRANSPARENT): Transparent center
+- setDrawCenterText(true): Enable center text
+- sliceSpace(3f): Gap between slices
+- selectionShift(5f): Selection animation
+- setExtraOffsets(25f, 5f, 25f, 5f): Space for outside labels
+            </div>
+
+            <h3>Color Palette</h3>
+            <div class="code-block">
+Premium Vibrant Colors:
+- #4F46E5 (Indigo 600)
+- #06B6D4 (Cyan 500)
+- #10B981 (Emerald 500)
+- #F59E0B (Amber 500)
+- #EC4899 (Pink 500)
+- #8B5CF6 (Violet 500)
+            </div>
+
+            <h3>Data Source</h3>
+            <div class="code-block">
+CareerInsight Data Model:
+data class CareerInsight(
+    val skill: String,
+    val demand: Int,        // 0-100 scale
+    val salary: String,     // Range format (e.g., "₹8-25 LPA")
+    val growth: String     // Percentage growth
+)
+
+Sample Data:
+- Software Developer: 95% demand, ₹8-25 LPA, 22% growth
+- Data Scientist: 92% demand, ₹10-30 LPA, 35% growth
+- Android Developer: 88% demand, ₹6-20 LPA, 18% growth
+- Cloud Engineer: 90% demand, ₹12-35 LPA, 30% growth
+- Cyber Security: 94% demand, ₹10-40 LPA, 28% growth
+            </div>
+        </div>
+
+        <div class="section" id="firebase-integration">
+            <h2>7. Firebase Integration</h2>
+
+            <h3> Firebase Services Configuration</h3>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>Cloud Messaging (FCM)</h4>
+                    <p>Firebase Cloud Messaging for push notifications delivering career alerts and updates to users</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Analytics</h4>
+                    <p>Firebase Analytics for user engagement tracking, event logging, and behavioral insights</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Configuration</h4>
+                    <p>google-services.json for project configuration with package name: com.nammaskill.ai</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Version Management</h4>
+                    <p>Firebase BOM 32.7.0 for centralized dependency version management</p>
+                </div>
+            </div>
+
+            <h3>Firebase Messaging Service Implementation</h3>
+            <div class="code-block">
+class FirebaseMessagingService : FirebaseMessagingService() {
+    override fun onMessageReceived(remoteMessage: RemoteMessage) {
+        // Handle incoming FCM messages
+        remoteMessage.notification?.let {
+            // Display notification with title and body
+            showNotification(it.title, it.body)
+        }
+        
+        // Handle data messages
+        remoteMessage.data.isNotEmpty().let {
+            // Process custom data payload
+            handleDataMessage(remoteMessage.data)
+        }
+    }
+    
+    override fun onNewToken(token: String) {
+        // Handle token refresh
+        // Send updated token to server
+    }
+}
+            </div>
+
+            <h3>Notification Helper Implementation</h3>
+            <div class="code-block">
+class NotificationHelper(private val context: Context) {
+    private val notificationManager = context.getSystemService(Context.NOTIFICATION_SERVICE) 
+        as NotificationManager
+    
+    fun showNotification(title: String, message: String) {
+        val channelId = "career_alerts_channel"
+        
+        // Create notification channel for Android O+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val channel = NotificationChannel(
+                channelId,
+                "Career Alerts",
+                NotificationManager.IMPORTANCE_HIGH
+            ).apply {
+                description = "Notifications for career updates and alerts"
+                enableLights(true)
+                lightColor = Color.BLUE
+                enableVibration(true)
+            }
+            notificationManager.createNotificationChannel(channel)
+        }
+        
+        val builder = NotificationCompat.Builder(context, channelId)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setContentTitle(title)
+            .setContentText(message)
+            .setPriority(NotificationCompat.PRIORITY_HIGH)
+            .setAutoCancel(true)
+        
+        notificationManager.notify(System.currentTimeMillis().toInt(), builder.build())
+    }
+}
+            </div>
+
+            <h3>Notification Features</h3>
+            <ul>
+                <li>Welcome notification on first application launch</li>
+                <li>Career alert push notifications via FCM</li>
+                <li>Custom notification channel for career alerts</li>
+                <li>POST_NOTIFICATIONS permission handling for Android 13+</li>
+                <li>High-priority notifications with sound and vibration</li>
+            </ul>
+        </div>
+
+        <div class="section" id="dependencies-analysis">
+            <h2>8. Dependencies Analysis</h2>
+
+            <h3>Complete Dependency Inventory</h3>
+            <table class="feature-table">
+                <tr>
+                    <th>Category</th>
+                    <th>Library</th>
+                    <th>Version</th>
+                    <th>Purpose</th>
+                    <th>License</th>
+                </tr>
+                <tr>
+                    <td>Core Android</td>
+                    <td>androidx.core:core-ktx</td>
+                    <td>1.12.0</td>
+                    <td>Core Kotlin extensions for Android</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Core Android</td>
+                    <td>androidx.appcompat:appcompat</td>
+                    <td>1.6.1</td>
+                    <td>AppCompat support library</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>UI</td>
+                    <td>com.google.android.material:material</td>
+                    <td>1.11.0</td>
+                    <td>Material Design components</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Layout</td>
+                    <td>androidx.constraintlayout</td>
+                    <td>2.1.4</td>
+                    <td>Constraint layout for complex UIs</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Lifecycle</td>
+                    <td>androidx.lifecycle:lifecycle-viewmodel-ktx</td>
+                    <td>2.7.0</td>
+                    <td>ViewModel with coroutines support</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Lifecycle</td>
+                    <td>androidx.lifecycle:lifecycle-livedata-ktx</td>
+                    <td>2.7.0</td>
+                    <td>LiveData reactive streams</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Lifecycle</td>
+                    <td>androidx.lifecycle:lifecycle-runtime-ktx</td>
+                    <td>2.7.0</td>
+                    <td>Lifecycle runtime extensions</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Navigation</td>
+                    <td>androidx.navigation:navigation-fragment-ktx</td>
+                    <td>2.7.6</td>
+                    <td>Fragment navigation component</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Navigation</td>
+                    <td>androidx.navigation:navigation-ui-ktx</td>
+                    <td>2.7.6</td>
+                    <td>Navigation UI components</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Networking</td>
+                    <td>com.squareup.retrofit2:retrofit</td>
+                    <td>2.9.0</td>
+                    <td>Type-safe REST client</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Networking</td>
+                    <td>com.squareup.retrofit2:converter-gson</td>
+                    <td>2.9.0</td>
+                    <td>Gson converter for Retrofit</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Networking</td>
+                    <td>com.squareup.okhttp3:okhttp</td>
+                    <td>4.12.0</td>
+                    <td>HTTP client with connection pooling</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Networking</td>
+                    <td>com.squareup.okhttp3:logging-interceptor</td>
+                    <td>4.12.0</td>
+                    <td>HTTP request/response logging</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Async</td>
+                    <td>org.jetbrains.kotlinx:kotlinx-coroutines-android</td>
+                    <td>1.7.3</td>
+                    <td>Android-specific coroutines</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Async</td>
+                    <td>org.jetbrains.kotlinx:kotlinx-coroutines-core</td>
+                    <td>1.7.3</td>
+                    <td>Core coroutines library</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Firebase</td>
+                    <td>com.google.firebase:firebase-bom</td>
+                    <td>32.7.0</td>
+                    <td>Firebase Bill of Materials</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Firebase</td>
+                    <td>com.google.firebase:firebase-messaging</td>
+                    <td>BOM</td>
+                    <td>Cloud Messaging</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Firebase</td>
+                    <td>com.google.firebase:firebase-analytics</td>
+                    <td>BOM</td>
+                    <td>Analytics</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Charts</td>
+                    <td>com.github.PhilJay:MPAndroidChart</td>
+                    <td>v3.1.0</td>
+                    <td>Chart library for Android</td>
+                    <td>Apache 2.0</td>
+                </tr>
+                <tr>
+                    <td>Serialization</td>
+                    <td>com.google.code.gson:gson</td>
+                    <td>2.10.1</td>
+                    <td>JSON serialization/deserialization</td>
+                    <td>Apache 2.0</td>
+                </tr>
+            </table>
+
+            <h3>Build Configuration</h3>
+            <div class="code-block">
+Android Build Configuration:
+- compileSdk: 34
+- minSdk: 24 (Android 7.0 Nougat)
+- targetSdk: 34 (Android 14)
+- Java Version: 17
+- Kotlin JVM Target: 17
+- BuildConfig: Enabled
+- ViewBinding: Enabled
+- Namespace: com.nammaskill.ai
+- Application ID: com.nammaskill.ai
+- Version Code: 1
+- Version Name: 1.0
+            </div>
+        </div>
+
+        <div class="section" id="project-structure">
+            <h2>9. Project Structure</h2>
+
+            <h3>Complete Directory Architecture</h3>
+            <div class="code-block">
+com.nammaskill.ai/
+├── MainActivity.kt                          # Main activity with navigation setup
+├── adapter/                                 # RecyclerView adapters
+│   ├── ChatAdapter.kt                      # Chat message list adapter
+│   ├── CourseAdapter.kt                    # Course card grid adapter
+│   └── InsightsAdapter.kt                 # Career insights list adapter
+├── data/                                    # Data models
+│   ├── ChatRequest.kt                      # API request data class
+│   ├── ChatResponse.kt                     # API response data class
+│   ├── CareerInsight.kt                    # Career analytics data model
+│   └── Course.kt                           # Course recommendation data model
+├── network/                                 # Network layer
+│   ├── ApiService.kt                       # Retrofit API interface definition
+│   └── RetrofitClient.kt                   # Retrofit client singleton
+├── repository/                              # Data repositories (Repository Pattern)
+│   ├── ChatRepository.kt                   # Chat data handling
+│   ├── CourseRepository.kt                 # Course data handling
+│   └── InsightsRepository.kt               # Insights data handling
+├── service/                                 # Background services
+│   └── FirebaseMessagingService.kt         # FCM service implementation
+├── ui/                                      # UI fragments
+│   ├── HomeFragment.kt                     # Home welcome screen
+│   ├── ChatFragment.kt                     # AI chatbot interface
+│   ├── CoursesFragment.kt                  # Course recommendations
+│   ├── ResumeFragment.kt                   # Resume generator
+│   ├── InterviewFragment.kt                # Mock interview simulator
+│   ├── InsightsFragment.kt                 # Career analytics dashboard
+│   └── HiddenActivity.kt                   # Hidden activity (easter egg)
+├── utils/                                   # Utility classes
+│   ├── AnimationUtils.kt                   # Animation helper functions
+│   ├── NotificationHelper.kt               # Notification management
+│   └── TextUtils.kt                        # Text processing utilities
+└── viewmodel/                               # ViewModels (MVVM)
+    ├── ChatViewModel.kt                    # Chat business logic
+    ├── CourseViewModel.kt                  # Course business logic
+    ├── ResumeViewModel.kt                  # Resume business logic
+    ├── InterviewViewModel.kt               # Interview business logic
+    └── InsightsViewModel.kt                # Insights business logic
+            </div>
+
+            <h3>Resource Structure</h3>
+            <div class="code-block">
+app/src/main/res/
+├── color/                                   # Color definitions
+├── drawable/                                # Drawable resources (54 items)
+│   ├── bg_chat_user_modern                 # User chat bubble background
+│   ├── bg_chat_ai_modern                   # AI chat bubble background
+│   └── [other drawables for UI elements]
+├── font/                                    # Custom fonts
+│   └── poppins_regular.ttf                # Poppins font family
+├── layout/                                  # XML layouts (11 items)
+│   ├── activity_main.xml                   # Main activity layout
+│   ├── fragment_chat.xml                   # Chat fragment layout
+│   ├── fragment_courses.xml                # Courses fragment layout
+│   ├── fragment_resume.xml                # Resume fragment layout
+│   ├── fragment_interview.xml               # Interview fragment layout
+│   ├── fragment_insights.xml                # Insights fragment layout
+│   ├── fragment_home.xml                   # Home fragment layout
+│   └── [other layouts]
+├── menu/                                    # Menu resources
+├── mipmap-anydpi-v26/                       # Adaptive icons
+├── navigation/                              # Navigation graph
+│   └── nav_graph.xml                       # Navigation configuration
+├── values/                                  # Default values
+│   ├── strings.xml                         # String resources
+│   ├── colors.xml                          # Color resources
+│   ├── themes.xml                          # Theme definitions
+│   └── dimens.xml                          # Dimension resources
+├── values-hi/                               # Hindi string resources
+├── values-kn/                               # Kannada string resources
+└── xml/                                     # XML configurations
+    ├── backup_rules.xml                    # Backup rules
+    └── data_extraction_rules.xml           # Data extraction rules
+            </div>
+        </div>
+
+        <div class="section" id="security-best-practices">
+            <h2>10. Security & Best Practices</h2>
+
+            <h3>Security Implementation</h3>
+            <h4>API Key Management</h4>
+            <ul>
+                <li>API keys stored in <code>local.properties</code> file (excluded from version control via .gitignore)</li>
+                <li>Keys injected into application via <code>BuildConfig</code> during Gradle build process</li>
+                <li>No hardcoded credentials in source code</li>
+                <li>BuildConfig fields are final and inaccessible at runtime modification</li>
+            </ul>
+
+            <div class="code-block">
+Build Configuration in build.gradle.kts:
+val localProperties = Properties()
+val localPropertiesFile = rootProject.file("local.properties")
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.inputStream().use { localProperties.load(it) }
+}
+buildConfigField("String", "GITHUB_MODELS_API_KEY", 
+    "\"${localProperties["GITHUB_MODELS_API_KEY"]}\"")
+            </div>
+
+            <h4>Network Security</h4>
+            <ul>
+                <li>All network calls use HTTPS protocol</li>
+                <li>SSL/TLS encryption for data in transit</li>
+                <li>Certificate pinning can be implemented for enhanced security</li>
+                <li>android:usesCleartextTraffic set to true for development (should be false in production)</li>
+            </ul>
+
+            <h4>Permission Management</h4>
+            <ul>
+                <li>Runtime permission requests for POST_NOTIFICATIONS (Android 13+)</li>
+                <li>INTERNET permission for network access</li>
+                <li>ACCESS_NETWORK_STATE permission for network connectivity checks</li>
+                <li>Proper permission handling with user-friendly explanations</li>
+            </ul>
+
+            <h4>Code Obfuscation</h4>
+            <ul>
+                <li>ProGuard rules configured for release builds</li>
+                <li>Code obfuscation to reverse-engineering protection</li>
+                <li>Resource shrinking to reduce APK size</li>
+            </ul>
+
+            <h3>Development Best Practices</h3>
+            <h4>Lifecycle Management</h4>
+            <ul>
+                <li>Coroutines launched in <code>viewModelScope</code> to prevent memory leaks</li>
+                <li>Automatic cancellation when ViewModel is cleared</li>
+                <li>Proper fragment lifecycle management with view binding nullification</li>
+                <li>LiveData observers automatically removed when lifecycle owner is destroyed</li>
+            </ul>
+
+            <h4>View Binding</h4>
+            <ul>
+                <li>Type-safe view access eliminating runtime casting errors</li>
+                <li>Null-safe with lifecycle awareness</li>
+                <li>Improved performance over findViewById</li>
+                <li>Proper nullification in onDestroyView to prevent memory leaks</li>
+            </ul>
+
+            <h4>Repository Pattern</h4>
+            <ul>
+                <li>Single source of truth for data management</li>
+                <li>Abstraction of data sources from ViewModels</li>
+                <li>Easier testing through dependency injection</li>
+                <li>Centralized error handling</li>
+            </ul>
+
+            <h4>Error Handling</h4>
+            <ul>
+                <li>Result type for success/failure handling</li>
+                <li>User-friendly error messages via LiveData observation</li>
+                <li>Proper exception handling in coroutines</li>
+                <li>Loading states for async operations</li>
+            </ul>
+        </div>
+
+        <div class="section" id="implementation-details">
+            <h2>11. Implementation Details</h2>
+
+            <h3>ViewModel Implementation Pattern</h3>
+            <div class="code-block">
+class ChatViewModel : ViewModel() {
+    private val chatRepository = ChatRepository()
+    
+    // LiveData for reactive UI updates
+    private val _messages = MutableLiveData&lt;List&lt;Pair&lt;String, Boolean&gt;&gt;&gt;()
+    val messages: LiveData&lt;List&lt;Pair&lt;String, Boolean&gt;&gt;&gt; = _messages
+    
+    private val _isLoading = MutableLiveData&lt;Boolean&gt;()
+    val isLoading: LiveData&lt;Boolean&gt; = _isLoading
+    
+    private val _error = MutableLiveData&lt;String?&gt;()
+    val error: LiveData&lt;String?&gt; = _error
+    
+    init {
+        _messages.value = listOf()
+    }
+    
+    fun sendMessage(message: String) {
+        viewModelScope.launch {
+            _isLoading.value = true
+            _error.value = null
+            
+            val currentList = _messages.value.orEmpty().toMutableList()
+            currentList.add(Pair(message, true)) // true = user message
+            _messages.value = currentList
+            
+            val result = chatRepository.sendMessage(message)
+            result.onSuccess { response ->
+                val botMessage = response.choices.firstOrNull()?.message?.content ?: "No response"
+                val updatedList = _messages.value.orEmpty().toMutableList()
+                updatedList.add(Pair(botMessage, false)) // false = AI message
+                _messages.value = updatedList
+            }.onFailure { exception ->
+                _error.value = exception.message
+            }
+            
+            _isLoading.value = false
+        }
+    }
+    
+    fun clearError() {
+        _error.value = null
+    }
+}
+            </div>
+
+            <h3>Fragment Lifecycle Implementation</h3>
+            <div class="code-block">
+class ChatFragment : Fragment() {
+    private var _binding: FragmentChatBinding? = null
+    private val binding get() = _binding!!
+    
+    private lateinit var viewModel: ChatViewModel
+    private lateinit var chatAdapter: ChatAdapter
+    
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        _binding = FragmentChatBinding.inflate(inflater, container, false)
+        return binding.root
+    }
+    
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        
+        viewModel = ViewModelProvider(this)[ChatViewModel::class.java]
+        
+        chatAdapter = ChatAdapter()
+        binding.recyclerViewChat.apply {
+            layoutManager = LinearLayoutManager(requireContext())
+            adapter = chatAdapter
+        }
+        
+        // Observe LiveData for reactive updates
+        viewModel.messages.observe(viewLifecycleOwner) { messages ->
+            chatAdapter.submitList(messages)
+            binding.recyclerViewChat.scrollToPosition(messages.size - 1)
+        }
+        
+        viewModel.isLoading.observe(viewLifecycleOwner) { isLoading ->
+            binding.progressBar.visibility = if (isLoading) View.VISIBLE else View.GONE
+            binding.fabSend.isEnabled = !isLoading
+        }
+        
+        viewModel.error.observe(viewLifecycleOwner) { error ->
+            error?.let {
+                Toast.makeText(requireContext(), it, Toast.LENGTH_LONG).show()
+                viewModel.clearError()
+            }
+        }
+    }
+    
+    override fun onDestroyView() {
+        super.onDestroyView()
+        _binding = null // Prevent memory leaks
+    }
+}
+            </div>
+
+            <h3>Animation Utilities</h3>
+            <div class="code-block">
+object AnimationUtils {
+    fun View.fadeIn() {
+        alpha = 0f
+        animate()
+            .alpha(1f)
+            .setDuration(300)
+            .start()
+    }
+    
+    fun View.addClickScaleAnimation() {
+        this.setOnClickListener {
+            it.animate()
+                .scaleX(0.95f)
+                .scaleY(0.95f)
+                .setDuration(100)
+                .withEndAction {
+                    it.animate()
+                        .scaleX(1f)
+                        .scaleY(1f)
+                        .setDuration(100)
+                        .start()
+                }
+                .start()
+        }
+    }
+}
+            </div>
+
+            <h3>Text Processing Utilities</h3>
+            <div class="code-block">
+object TextUtils {
+    fun cleanMarkdown(text: String): String {
+        return text
+            .replace(Regex("#+\\s"), "")
+            .replace(Regex("\\*\\*"), "")
+            .replace(Regex("\\*"), "")
+            .replace(Regex("```"), "")
+            .trim()
+    }
+}
+            </div>
+        </div>
+
+        <div class="section" id="performance-optimization">
+            <h2>12. Performance Optimization</h2>
+
+            <h3>Memory Management</h3>
+            <ul>
+                <li>ViewBinding nullification in onDestroyView to prevent memory leaks</li>
+                <li>ViewModelScope for automatic coroutine cancellation</li>
+                <li>RecyclerView with ViewHolder pattern for efficient list scrolling</li>
+                <li>Lazy initialization of Retrofit client singleton</li>
+            </ul>
+
+            <h3>Network Optimization</h3>
+            <ul>
+                <li>Connection pooling via OkHttp</li>
+                <li>Automatic GZIP compression</li>
+                <li>Response caching can be implemented for offline support</li>
+                <li>Appropriate timeout configurations (30 seconds)</li>
+            </ul>
+
+            <h3>UI Performance</h3>
+            <ul>
+                <li>ViewBinding for faster view access than findViewById</li>
+                <li>LiveData for efficient data observation</li>
+                <li>DiffUtil can be implemented in RecyclerView adapters for better performance</li>
+                <li>Hardware-accelerated animations</li>
+            </ul>
+
+            <h3>Build Optimization</h3>
+            <ul>
+                <li>ProGuard for code obfuscation and shrinking</li>
+                <li>Resource shrinking in release builds</li>
+                <li>APK size optimization through proper dependency management</li>
+                <li>R8 compiler for optimized bytecode</li>
+            </ul>
+
+            <h3>Key Performance Indicators</h3>
+            <table class="feature-table">
+                <tr>
+                    <th>Metric</th>
+                    <th>Target</th>
+                    <th>Implementation</th>
+                </tr>
+                <tr>
+                    <td>API Response Time</td>
+                    <td>&lt; 3 seconds</td>
+                    <td>30-second timeout, coroutine-based async</td>
+                </tr>
+                <tr>
+                    <td>App Startup Time</td>
+                    <td>&lt; 2 seconds</td>
+                    <td>Lazy initialization, optimized dependencies</td>
+                </tr>
+                <tr>
+                    <td>Chart Animation</td>
+                    <td>Smooth 60fps</td>
+                    <td>Hardware-accelerated, custom easing</td>
+                </tr>
+                <tr>
+                    <td>Memory Usage</td>
+                    <td>&lt; 100MB</td>
+                    <td>Proper lifecycle management, view binding nullification</td>
+                </tr>
+                <tr>
+                    <td>Min SDK Support</td>
+                    <td>API 24+</td>
+                    <td>Android 7.0+ compatibility</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section" id="future-enhancements">
+            <h2>13. Future Enhancements</h2>
+
+            <h3>Planned Features</h3>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>Local Storage</h4>
+                    <p>Implement Room Database for caching AI responses, saving generated resumes, and maintaining conversation history</p>
+                </div>
+                <div class="tech-card">
+                    <h4>User Authentication</h4>
+                    <p>Firebase Authentication for personalized data syncing, user profiles, and cross-device synchronization</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Voice Interaction</h4>
+                    <p>Android Speech-to-Text integration for voice-based chat and interview practice</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Real-time Data</h4>
+                    <p>Job market data scrapers and APIs for accurate, up-to-date career insights</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Offline Mode</h4>
+                    <p>Cache responses and implement offline-first architecture for improved accessibility</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Extended AI Models</h4>
+                    <p>Support for additional LLM providers (OpenAI, Anthropic, Google AI) with model selection</p>
+                </div>
+            </div>
+
+            <h3>Technical Improvements</h3>
+            <ul>
+                <li>Implement Hilt/Dagger for dependency injection</li>
+                <li>Add unit tests and instrumented tests</li>
+                <li>Implement CI/CD pipeline with GitHub Actions</li>
+                <li>Add crash reporting with Firebase Crashlytics</li>
+                <li>Implement deep linking for specific features</li>
+                <li>Add widget support for home screen</li>
+                <li>Implement dark mode support</li>
+                <li>Add accessibility features for screen readers</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <h3>NammaSkillAI Technical Documentation</h3>
+            <p>Version 1.0 | April 2026</p>
+            <p style="margin-top: 10px;">Built using Kotlin, Android Studio, and Modern Android Development Practices</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">
+                <strong>Technologies:</strong> Android, Kotlin, AI, LLM, GPT-4o-mini, MVVM, Retrofit, Material Design 3, 
+                MPAndroidChart, Firebase, Coroutines, LiveData, Navigation, ViewBinding, OkHttp, Gson
+            </p>
+            <p style="margin-top: 10px; font-size: 0.9em;">
+                <strong>Architecture:</strong> MVVM Pattern, Repository Pattern, Single Activity Architecture, 
+                Jetpack Navigation, Reactive Programming
+            </p>
+        </div>
+    </div>
+</body>
+</html>

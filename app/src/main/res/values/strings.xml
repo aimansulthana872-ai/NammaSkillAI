@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">NammaSkill AI</string>
+    <string name="home">Home</string>
+    <string name="chatbot">Chatbot</string>
+    <string name="courses">Courses</string>
+    <string name="resume">Resume</string>
+    <string name="insights">Insights</string>
+    <string name="interview">Interview</string>
+    <string name="send">Send</string>
+    <string name="type_message">Type a message…</string>
+    <string name="welcome">Welcome to NammaSkill AI ✨</string>
+    <string name="motivational_quote">\"Your future is created by what you do today, not tomorrow.\"</string>
+    <string name="welcome_subtitle">Your Smart Career Assistant</string>
+    <string name="course_recommendation">Course Recommendation</string>
+    <string name="resume_generator">Resume Generator</string>
+    <string name="career_insights">Career Insights</string>
+    <string name="mock_interview">Mock Interview</string>
+    <string name="generate">Generate</string>
+    <string name="enter_name">Enter your name</string>
+    <string name="enter_education">Enter your education (e.g., 10th, 12th, Graduate)</string>
+    <string name="enter_skill">Enter your skill/course</string>
+    <string name="loading">Loading…</string>
+    <string name="error">Error occurred</string>
+    <string name="retry">Retry</string>
+    <string name="start_interview">Start Interview</string>
+    <string name="submit_answer">Submit Answer</string>
+    <string name="type_answer_hint">Type your answer...</string>
+    <string name="interviewer_feedback">Interviewer\'s Question/Feedback:</string>
+    <string name="enter_role_hint">Job role (e.g., Android Developer)</string>
+    <string name="please_enter_education">Please enter your education</string>
+    <string name="please_enter_role">Please enter a job role</string>
+    <string name="please_type_answer">Please type your answer</string>
+    <string name="could_not_open_link">Could not open link</string>
+    <string name="select_language">Select Language</string>
+    <string name="english">English</string>
+    <string name="hindi">Hindi</string>
+    <string name="kannada">Kannada</string>
+
+    <!-- About Section -->
+    <string name="about_me">About Me</string>
+    <string name="developed_by">Developed by C Aiman Sulthana</string>
+    <string name="linkedin_text">LinkedIn Profile</string>
+    <string name="email_text">Email: aimansulthana872@gmail.com</string>
+    <string name="linkedin_url">https://www.linkedin.com/in/aiman-sulthana-22577a3aa</string>
+    <string name="contact_email">aimansulthana872@gmail.com</string>
+    <string name="select_language_dialog">Choose your preferred language</string>
+
+    <!-- Chart Titles -->
+    <string name="skill_demand_title">Skill Demand Trend</string>
+    <string name="demand_distribution_title">Market Demand Distribution</string>
+    <string name="demand_label">Demand: </string>
+    <string name="salary_label">Salary: </string>
+    <string name="growth_label">Growth: </string>
+
+    <!-- Additional strings for layouts -->
+    <string name="duration_label">Duration: </string>
+    <string name="level_label">Level: </string>
+    <string name="you">You</string>
+    <string name="ai_assistant">AI Assistant</string>
+    <string name="track_skill_demand">Track skill demand in real-time</string>
+    <string name="view_details">View Details →</string>
+    <string name="filter">Filter</string>
+    <string name="demand_tip">Software Developer demand is highest today</string>
+    <string name="analytics">Analytics Icon</string>
+    <string name="please_fill_all_fields">Please fill all fields</string>
+</resources>
